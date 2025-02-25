@@ -1,3 +1,10 @@
+# Introdução: 
+
+ A área de Cartões tem um enorme volume de dados gerados diariamente, mas esses dados precisam ser estruturados antes de se tornarem insights acionáveis. Hoje, um analista de BI teria dificuldades para acessar as informações e criar um painel com indicadores relevantes. Nosso projeto resolve esse problema.
+
+Desenvolvemos uma abordagem baseada em boas práticas de engenharia de dados e no conceito de Modern Data Stack, permitindo que os dados fluam de forma otimizada até o analista de BI.
+
+
 # Desenho de Arquitetura
 
 Segue abaixo um desenho que explica as integrações e ferramentas que sugerimos nesse projeto.
