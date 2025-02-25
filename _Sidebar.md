@@ -1,4 +1,6 @@
 * [Sobre o Projeto](https://github.com/pandex7/jump_case/wiki/Sobre-o-Projeto)
 * [O Desafio](https://github.com/pandex7/jump_case/wiki/O-Desafio)
+* [Preparando o ambiente](https://github.com/pandex7/jump_case/wiki/Preparando-o-ambiente)
 * [O papel do dbt](https://github.com/pandex7/jump_case/wiki/O-Papel-do-dbt-na-Arquitetura.)
 * [O papel do Databricks](https://github.com/pandex7/jump_case/wiki/O-papel-do-Databricks-na-Arquitetura)
+* [Explicando o Scripts e recursos criados](https://github.com/pandex7/jump_case/wiki/Explicando-Scripts-e-Recursos-Criados.)
